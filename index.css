@@ -1,0 +1,217 @@
+html {
+	scroll-behavior: smooth;
+}
+body {
+	background: #080808;
+	color: aliceblue;
+}
+
+main {
+	padding: 0 64px;
+}
+
+h1 {
+	font-size: 64px;
+	padding: 16px 0;
+}
+
+h2 {
+	font-size: 32px;
+	padding: 8px 0;
+}
+
+h3 {
+	font-size: 24px;
+	padding: 6px 0;
+}
+
+h4 {
+	font-size: 12px;
+	padding: 3px 0;
+	font-style: italic;
+}
+
+section{
+    padding: 16px 0;
+}
+
+.btn{
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: 2px solid #080808;
+}
+
+.btn:hover{
+    cursor: pointer;
+}
+
+.btn-primary{
+    background: #00650F;
+    color: aliceblue;
+}
+
+/* HEADER Classes */
+header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background: #151514;
+	position: sticky;
+	top: 0;
+	z-index: 1;
+	padding: 0 64px;
+}
+
+.logo {
+	width: 128px;
+	height: 100%;
+}
+
+.nav {
+	display: flex;
+	justify-content: space-between;
+	gap: 64px;
+}
+
+.has-dropdown {
+	position: relative;
+}
+
+.dropdown {
+	position: absolute;
+	top: 100%;
+	left: -8px;
+	width: max-content;
+	min-width: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	background-color: #151514;
+	padding: 8px;
+	opacity: 0;
+	visibility: hidden;
+	transform: translateY(8px);
+	transition: 0.2s;
+	white-space: nowrap;
+}
+
+.has-dropdown:hover .dropdown,
+.has-dropdown:focus-within .dropdown {
+	opacity: 1;
+	visibility: visible;
+	transform: none;
+}
+
+/* Hero Section */
+.hero {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+}
+
+.hero-description {
+	font-size: 32px;
+}
+
+.video {
+	width: 100%;
+	height: 100%;
+}
+
+/* Features Section */
+
+.feature-description {
+	display: flex;
+	align-items: flex-start;
+}
+
+/* Bonus Selection Section */
+
+.bonus-feature {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 16px;
+}
+
+.cards-container {
+	width: 100%;
+	display: flex;
+	justify-content: space-evenly;
+}
+
+.bonus-card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-evenly;
+	background: #151514;
+	width: 200px;
+	height: 300px;
+	border-radius: 16px;
+	padding: 8px 16px;
+	text-align: center;
+}
+
+/* Demo Section */
+.demo-frame {
+	position: relative;
+	aspect-ratio: 16 / 9;
+}
+
+.demo-poster,
+.demo-iframe {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	border: 0;
+}
+
+.demo-play {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+
+/* Footer */
+footer {
+	background: #151514;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 32px;
+    padding: 16px 0;
+}
+
+.footer-brand {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 16px;
+}
+
+.footer-logo {
+	width: 128px;
+	height: auto;
+}
+
+.footer-nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 64px;
+}
+
+.footer-nav ul {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.footer-legal {
+	flex-basis: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
